@@ -1,12 +1,12 @@
 {
   "metadata": {
-    "generated_at": "2026-11-25T06:15:26.601Z",
+    "generated_at": "2026-11-28T21:18:19.645045+00:00",
     "category": "oot",
     "goal": "Bingo",
-    "mode": "normal",
-    "start_date": "2020-01-01",
-    "end_date": "2026-11-24",
-    "total_races": 4553
+    "start_date": "2020-05-05",
+    "end_date": "2026-11-28",
+    "total_races": 4553,
+    "unique_players": 211
   },
   "races": [
     {
@@ -8520,7 +8520,7 @@
           "full_name": "TKC#3344",
           "status": "done",
           "finish_time": "P0DT01H03M47S",
-          "finish_seconds": 3827,
+          "finish_seconds": 3827.0,
           "place": 1
         },
         {
@@ -8529,7 +8529,7 @@
           "full_name": "hayafo#5463",
           "status": "done",
           "finish_time": "P0DT01H17M44S",
-          "finish_seconds": 4664,
+          "finish_seconds": 4664.0,
           "place": 2
         }
       ]
@@ -13832,7 +13832,7 @@
           "full_name": "Adam#1096",
           "status": "done",
           "finish_time": "P0DT01H17M06S",
-          "finish_seconds": 4626,
+          "finish_seconds": 4626.0,
           "place": 1
         },
         {
@@ -35253,7 +35253,7 @@
           "full_name": "the__consultant#3076",
           "status": "done",
           "finish_time": "P0DT01H17M44S",
-          "finish_seconds": 4664,
+          "finish_seconds": 4664.0,
           "place": 2
         }
       ]
@@ -40558,7 +40558,7 @@
           "full_name": "Nalle#4098",
           "status": "done",
           "finish_time": "P0DT01H36M29S",
-          "finish_seconds": 5789,
+          "finish_seconds": 5789.0,
           "place": 4
         },
         {
@@ -45834,7 +45834,7 @@
           "full_name": "Adam#1096",
           "status": "done",
           "finish_time": "P0DT01H36M12S",
-          "finish_seconds": 5772,
+          "finish_seconds": 5772.0,
           "place": 4
         },
         {
@@ -45865,7 +45865,7 @@
           "full_name": "Reaper#1546",
           "status": "done",
           "finish_time": "P0DT01H26M08S",
-          "finish_seconds": 5168,
+          "finish_seconds": 5168.0,
           "place": 1
         },
         {
@@ -45874,7 +45874,7 @@
           "full_name": "Adam#1096",
           "status": "done",
           "finish_time": "P0DT01H34M45S",
-          "finish_seconds": 5685,
+          "finish_seconds": 5685.0,
           "place": 2
         },
         {
@@ -45883,7 +45883,7 @@
           "full_name": "Worn_Mittens#6585",
           "status": "done",
           "finish_time": "P0DT01H37M11S",
-          "finish_seconds": 5831,
+          "finish_seconds": 5831.0,
           "place": 3
         }
       ]
@@ -53561,7 +53561,7 @@
           "full_name": "brocolli4#4585",
           "status": "done",
           "finish_time": "P0DT01H52M44S",
-          "finish_seconds": 6764,
+          "finish_seconds": 6764.0,
           "place": 2
         },
         {
@@ -72664,7 +72664,7 @@
           "full_name": "juwk#1061",
           "status": "done",
           "finish_time": "P0DT01H14M15S",
-          "finish_seconds": 4455,
+          "finish_seconds": 4455.0,
           "place": 2
         }
       ]
@@ -83592,6 +83592,9 @@
           "place": 1
         },
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "dnf",
           "finish_time": null,
           "finish_seconds": null,
@@ -84033,7 +84036,7 @@
           "full_name": "MooseOoT#5740",
           "status": "done",
           "finish_time": "P0DT01H22M54S",
-          "finish_seconds": 4974,
+          "finish_seconds": 4974.0,
           "place": 1
         },
         {
@@ -85005,6 +85008,9 @@
       "finished_count": 2,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H13M15.139375S",
           "finish_seconds": 4395.139375,
@@ -85064,6 +85070,9 @@
       "finished_count": 2,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H05M21.325137S",
           "finish_seconds": 3921.325137,
@@ -85713,6 +85722,9 @@
           "place": 1
         },
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H16M27.412233S",
           "finish_seconds": 4587.412233,
@@ -88019,6 +88031,9 @@
       "finished_count": 1,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H10M47.582922S",
           "finish_seconds": 4247.582922,
@@ -89234,6 +89249,9 @@
       "finished_count": 2,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H10M44.827960S",
           "finish_seconds": 4244.82796,
@@ -92819,7 +92837,7 @@
           "full_name": "the__consultant#3076",
           "status": "done",
           "finish_time": "P0DT01H18M42S",
-          "finish_seconds": 4722,
+          "finish_seconds": 4722.0,
           "place": 2
         }
       ]
@@ -93996,6 +94014,9 @@
       "finished_count": 2,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H11M43.027025S",
           "finish_seconds": 4303.027025,
@@ -94919,6 +94940,9 @@
           "place": 3
         },
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H11M45.681787S",
           "finish_seconds": 4305.681787,
@@ -95946,6 +95970,9 @@
       "finished_count": 3,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H13M54.524221S",
           "finish_seconds": 4434.524221,
@@ -95983,6 +96010,9 @@
       "finished_count": 4,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H10M06.539461S",
           "finish_seconds": 4206.539461,
@@ -96029,6 +96059,9 @@
       "finished_count": 5,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H12M49.675415S",
           "finish_seconds": 4369.675415,
@@ -96129,6 +96162,9 @@
           "place": 5
         },
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "dnf",
           "finish_time": null,
           "finish_seconds": null,
@@ -96210,6 +96246,9 @@
       "finished_count": 5,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H06M49.267502S",
           "finish_seconds": 4009.267502,
@@ -96314,6 +96353,9 @@
       "finished_count": 3,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H09M59.226069S",
           "finish_seconds": 4199.226069,
@@ -96418,6 +96460,9 @@
           "place": 1
         },
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H13M44.265733S",
           "finish_seconds": 4424.265733,
@@ -118354,6 +118399,9 @@
           "place": 1
         },
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H09M47.861955S",
           "finish_seconds": 4187.861955,
@@ -119048,6 +119096,9 @@
       "finished_count": 2,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H07M42.803638S",
           "finish_seconds": 4062.803638,
@@ -120629,6 +120680,9 @@
           "place": 1
         },
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H13M57.573137S",
           "finish_seconds": 4437.573137,
@@ -120943,7 +120997,7 @@
           "full_name": "moosecrap#5248",
           "status": "done",
           "finish_time": "P0DT01H42M49S",
-          "finish_seconds": 6169,
+          "finish_seconds": 6169.0,
           "place": 2
         }
       ]
@@ -126088,6 +126142,9 @@
       "finished_count": 2,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H09M44.457318S",
           "finish_seconds": 4184.457318,
@@ -127636,6 +127693,9 @@
       "finished_count": 2,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H10M08.288594S",
           "finish_seconds": 4208.288594,
@@ -129208,6 +129268,9 @@
           "place": 1
         },
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H09M12.166032S",
           "finish_seconds": 4152.166032,
@@ -130886,6 +130949,9 @@
       "finished_count": 2,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H08M32.509556S",
           "finish_seconds": 4112.509556,
@@ -131021,6 +131087,9 @@
           "place": 2
         },
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H13M08.205446S",
           "finish_seconds": 4388.205446,
@@ -131253,6 +131322,9 @@
       "finished_count": 4,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H12M43.135604S",
           "finish_seconds": 4363.135604,
@@ -131432,6 +131504,9 @@
       "finished_count": 6,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H11M26.857360S",
           "finish_seconds": 4286.85736,
@@ -133038,6 +133113,9 @@
       "finished_count": 12,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H12M40.797400S",
           "finish_seconds": 4360.7974,
@@ -133214,6 +133292,9 @@
       "finished_count": 2,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H12M14.503667S",
           "finish_seconds": 4334.503667,
@@ -133251,6 +133332,9 @@
           "place": 1
         },
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H09M14.386803S",
           "finish_seconds": 4154.386803,
@@ -134559,6 +134643,9 @@
           "place": 1
         },
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H13M22.081641S",
           "finish_seconds": 4402.081641,
@@ -134713,6 +134800,9 @@
           "place": 4
         },
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H11M53.831596S",
           "finish_seconds": 4313.831596,
@@ -142400,6 +142490,9 @@
       "finished_count": 5,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H17M06.013199S",
           "finish_seconds": 4626.013199,
@@ -153236,6 +153329,9 @@
       "finished_count": 2,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H09M25.766255S",
           "finish_seconds": 4165.7662550000005,
@@ -153264,6 +153360,9 @@
       "finished_count": 2,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H09M41.640235S",
           "finish_seconds": 4181.640235,
@@ -153581,6 +153680,9 @@
           "place": 4
         },
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "dnf",
           "finish_time": null,
           "finish_seconds": null,
@@ -153871,6 +153973,9 @@
           "place": 2
         },
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "dnf",
           "finish_time": null,
           "finish_seconds": null,
@@ -153984,6 +154089,9 @@
           "place": 4
         },
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H44M12.378636S",
           "finish_seconds": 6252.378636,
@@ -154021,6 +154129,9 @@
       "finished_count": 2,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H07M50.509905S",
           "finish_seconds": 4070.509905,
@@ -154889,6 +155000,9 @@
       "finished_count": 2,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H05M12.101731S",
           "finish_seconds": 3912.101731,
@@ -155277,6 +155391,9 @@
       "finished_count": 1,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H05M36.138761S",
           "finish_seconds": 3936.138761,
@@ -156807,6 +156924,9 @@
           "place": 1
         },
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H12M52.014194S",
           "finish_seconds": 4372.014194,
@@ -158579,6 +158699,9 @@
       "finished_count": 2,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H05M20.888037S",
           "finish_seconds": 3920.888037,
@@ -159817,6 +159940,9 @@
       "finished_count": 2,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H11M31.202671S",
           "finish_seconds": 4291.202671,
@@ -161997,6 +162123,9 @@
       "finished_count": 2,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H10M14.983554S",
           "finish_seconds": 4214.983554,
@@ -166649,6 +166778,9 @@
       "finished_count": 3,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H08M43.480400S",
           "finish_seconds": 4123.4804,
@@ -166686,6 +166818,9 @@
       "finished_count": 3,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H13M03.539782S",
           "finish_seconds": 4383.539782,
@@ -166772,6 +166907,9 @@
       "finished_count": 1,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT00H58M11.551605S",
           "finish_seconds": 3491.551605,
@@ -166929,6 +167067,9 @@
       "finished_count": 4,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H11M41.430414S",
           "finish_seconds": 4301.430414,
@@ -166984,6 +167125,9 @@
       "finished_count": 3,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H06M31.140405S",
           "finish_seconds": 3991.140405,
@@ -167021,6 +167165,9 @@
       "finished_count": 6,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H10M43.453060S",
           "finish_seconds": 4243.45306,
@@ -167852,6 +167999,9 @@
           "place": 6
         },
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "dnf",
           "finish_time": null,
           "finish_seconds": null,
@@ -167929,6 +168079,9 @@
       "finished_count": 4,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H11M38.188130S",
           "finish_seconds": 4298.1881300000005,
@@ -169928,6 +170081,9 @@
           "place": 1
         },
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H09M05.387030S",
           "finish_seconds": 4145.38703,
@@ -170367,6 +170523,9 @@
           "place": 1
         },
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H11M26.918159S",
           "finish_seconds": 4286.918159,
@@ -170458,6 +170617,9 @@
           "place": 6
         },
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "dnf",
           "finish_time": null,
           "finish_seconds": null,
@@ -170522,6 +170684,9 @@
           "place": 4
         },
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "dnf",
           "finish_time": null,
           "finish_seconds": null,
@@ -170630,6 +170795,9 @@
       "finished_count": 5,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H05M20.455566S",
           "finish_seconds": 3920.455566,
@@ -170846,6 +171014,9 @@
       "finished_count": 5,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H10M35.806127S",
           "finish_seconds": 4235.806127,
@@ -171668,6 +171839,9 @@
           "place": 3
         },
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H19M32.682967S",
           "finish_seconds": 4772.682967,
@@ -171996,6 +172170,9 @@
           "place": 2
         },
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H13M15.549021S",
           "finish_seconds": 4395.549021,
@@ -172901,7 +173078,7 @@
           "full_name": "Link11#5320",
           "status": "done",
           "finish_time": "P0DT01H29M45S",
-          "finish_seconds": 5385,
+          "finish_seconds": 5385.0,
           "place": 3
         },
         {
@@ -173016,6 +173193,9 @@
       "finished_count": 8,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H11M42.420207S",
           "finish_seconds": 4302.420207,
@@ -173125,6 +173305,9 @@
           "place": 1
         },
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H14M32.256482S",
           "finish_seconds": 4472.256482,
@@ -173367,6 +173550,9 @@
       "finished_count": 7,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H12M27.654998S",
           "finish_seconds": 4347.654998,
@@ -173440,6 +173626,9 @@
       "finished_count": 12,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H09M35.633286S",
           "finish_seconds": 4175.633286,
@@ -173661,6 +173850,9 @@
           "place": 7
         },
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "dnf",
           "finish_time": null,
           "finish_seconds": null,
@@ -174443,6 +174635,9 @@
       "finished_count": 9,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H11M31.741409S",
           "finish_seconds": 4291.741409,
@@ -176090,6 +176285,9 @@
           "place": 1
         },
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H09M34.168576S",
           "finish_seconds": 4174.168576,
@@ -176118,6 +176316,9 @@
           "place": 1
         },
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "dnf",
           "finish_time": null,
           "finish_seconds": null,
@@ -177047,6 +177248,9 @@
           "place": 6
         },
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H12M29.611391S",
           "finish_seconds": 4349.611391,
@@ -177325,6 +177529,9 @@
       "finished_count": 2,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H05M40.605740S",
           "finish_seconds": 3940.60574,
@@ -177602,6 +177809,9 @@
           "place": 1
         },
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H20M28.084353S",
           "finish_seconds": 4828.084353,
@@ -177790,6 +178000,9 @@
           "place": 3
         },
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H13M20.151405S",
           "finish_seconds": 4400.151405,
@@ -177917,6 +178130,9 @@
           "place": 2
         },
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H07M58.533422S",
           "finish_seconds": 4078.533422,
@@ -178450,6 +178666,9 @@
           "place": 2
         },
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H17M52.455212S",
           "finish_seconds": 4672.455212,
@@ -178705,6 +178924,9 @@
       "finished_count": 2,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H04M04.528068S",
           "finish_seconds": 3844.528068,
@@ -178796,6 +179018,9 @@
           "place": null
         },
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "dnf",
           "finish_time": null,
           "finish_seconds": null,
@@ -179652,6 +179877,9 @@
           "place": 1
         },
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H10M57.044088S",
           "finish_seconds": 4257.044088,
@@ -179739,6 +179967,9 @@
           "place": 11
         },
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "dnf",
           "finish_time": null,
           "finish_seconds": null,
@@ -179803,6 +180034,9 @@
           "place": 5
         },
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H29M34.181024S",
           "finish_seconds": 5374.181024,
@@ -179849,6 +180083,9 @@
           "place": 2
         },
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H11M39.484970S",
           "finish_seconds": 4299.48497,
@@ -180499,6 +180736,9 @@
       "finished_count": 2,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H05M42.604303S",
           "finish_seconds": 3942.604303,
@@ -180803,6 +181043,9 @@
           "place": 4
         },
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H58M01.444104S",
           "finish_seconds": 7081.444104,
@@ -182384,6 +182627,9 @@
       "finished_count": 16,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H06M10.328901S",
           "finish_seconds": 3970.328901,
@@ -182762,6 +183008,9 @@
       "finished_count": 2,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H12M27.116455S",
           "finish_seconds": 4347.116455,
@@ -184496,6 +184745,9 @@
           "place": 1
         },
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H07M52.526258S",
           "finish_seconds": 4072.526258,
@@ -185242,6 +185494,9 @@
       "finished_count": 2,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H09M05.349280S",
           "finish_seconds": 4145.34928,
@@ -186858,6 +187113,9 @@
       "finished_count": 2,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H10M04.852402S",
           "finish_seconds": 4204.852402,
@@ -186957,6 +187215,9 @@
           "place": 1
         },
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H11M05.801861S",
           "finish_seconds": 4265.801861,
@@ -187268,6 +187529,9 @@
           "place": 13
         },
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "dnf",
           "finish_time": null,
           "finish_seconds": null,
@@ -189447,6 +189711,9 @@
       "finished_count": 13,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H10M30.068774S",
           "finish_seconds": 4230.068774,
@@ -189668,6 +189935,9 @@
       "finished_count": 20,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H03M48.084007S",
           "finish_seconds": 3828.084007,
@@ -190420,7 +190690,7 @@
           "full_name": "QuickKiran#6600",
           "status": "done",
           "finish_time": "P0DT01H33M00S",
-          "finish_seconds": 5580,
+          "finish_seconds": 5580.0,
           "place": 4
         },
         {
@@ -190429,7 +190699,7 @@
           "full_name": "the__consultant#3076",
           "status": "done",
           "finish_time": "P0DT01H36M00S",
-          "finish_seconds": 5760,
+          "finish_seconds": 5760.0,
           "place": 5
         },
         {
@@ -190438,7 +190708,7 @@
           "full_name": "DiamondFlash27#2934",
           "status": "done",
           "finish_time": "P0DT01H40M35S",
-          "finish_seconds": 6035,
+          "finish_seconds": 6035.0,
           "place": 6
         },
         {
@@ -190447,7 +190717,7 @@
           "full_name": "Link11#5320",
           "status": "done",
           "finish_time": "P0DT01H53M20S",
-          "finish_seconds": 6800,
+          "finish_seconds": 6800.0,
           "place": 7
         }
       ]
@@ -190767,6 +191037,9 @@
           "place": 3
         },
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H28M04.217633S",
           "finish_seconds": 5284.217633,
@@ -191307,6 +191580,9 @@
       "finished_count": 7,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H13M47.954464S",
           "finish_seconds": 4427.954464,
@@ -191607,6 +191883,9 @@
           "place": 2
         },
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H18M01.574497S",
           "finish_seconds": 4681.574497,
@@ -191855,6 +192134,9 @@
           "place": 2
         },
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H09M49.301297S",
           "finish_seconds": 4189.301297,
@@ -192240,6 +192522,9 @@
       "finished_count": 4,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H11M18.086112S",
           "finish_seconds": 4278.086112,
@@ -192865,6 +193150,9 @@
           "place": 2
         },
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H22M11.425325S",
           "finish_seconds": 4931.425325,
@@ -193182,6 +193470,9 @@
       "finished_count": 9,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H10M01.205511S",
           "finish_seconds": 4201.205511,
@@ -193447,6 +193738,9 @@
       "finished_count": 3,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H07M00.979128S",
           "finish_seconds": 4020.979128,
@@ -193930,6 +194224,9 @@
       "finished_count": 3,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H12M16.480142S",
           "finish_seconds": 4336.480142,
@@ -194092,6 +194389,9 @@
       "finished_count": 14,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H11M10.312004S",
           "finish_seconds": 4270.312004,
@@ -194273,6 +194573,9 @@
           "place": 4
         },
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H18M05.216352S",
           "finish_seconds": 4685.216352,
@@ -194985,7 +195288,7 @@
           "full_name": "xwillmarktheplace#9143",
           "status": "done",
           "finish_time": "P0DT01H27M20S",
-          "finish_seconds": 5240,
+          "finish_seconds": 5240.0,
           "place": 4
         }
       ]
@@ -195167,6 +195470,9 @@
       "finished_count": 4,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H11M45.164019S",
           "finish_seconds": 4305.164019,
@@ -195704,6 +196010,9 @@
       "finished_count": 7,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H10M03.026831S",
           "finish_seconds": 4203.026831,
@@ -196626,6 +196935,9 @@
           "place": 3
         },
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H18M59.302250S",
           "finish_seconds": 4739.30225,
@@ -197038,6 +197350,9 @@
       "finished_count": 6,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H18M39.323803S",
           "finish_seconds": 4719.323803,
@@ -197138,6 +197453,9 @@
           "place": 2
         },
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H14M04.036315S",
           "finish_seconds": 4444.036315,
@@ -197256,6 +197574,9 @@
       "finished_count": 2,
       "entrants": [
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H11M54.774378S",
           "finish_seconds": 4314.774378,
@@ -197489,6 +197810,9 @@
           "place": 1
         },
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H09M55.995970S",
           "finish_seconds": 4195.99597,
@@ -197562,6 +197886,9 @@
           "place": 1
         },
         {
+          "user_id": null,
+          "username": null,
+          "full_name": null,
           "status": "done",
           "finish_time": "P0DT01H10M18.097857S",
           "finish_seconds": 4218.097857,
@@ -199555,7 +199882,7 @@
           "full_name": "LiterallyLake#3658",
           "status": "done",
           "finish_time": "P0DT01H22M03S",
-          "finish_seconds": 4923,
+          "finish_seconds": 4923.0,
           "place": 1
         },
         {
@@ -199564,7 +199891,7 @@
           "full_name": "QuickKiran#6600",
           "status": "done",
           "finish_time": "P0DT01H31M17S",
-          "finish_seconds": 5477,
+          "finish_seconds": 5477.0,
           "place": 2
         },
         {
