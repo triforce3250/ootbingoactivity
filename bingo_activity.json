@@ -1,14 +1,85 @@
 {
   "metadata": {
-    "generated_at": "2026-11-29T06:11:42.410462+00:00",
+    "generated_at": "2026-11-30T06:45:31.686939+00:00",
     "category": "oot",
     "goal": "Bingo",
     "start_date": "2020-05-05",
-    "end_date": "2026-11-29",
-    "total_races": 4553,
+    "end_date": "2026-11-30",
+    "total_races": 4555,
     "unique_players": 211
   },
   "races": [
+    {
+      "name": "oot/graceful-likelike-6166",
+      "url": "https://racetime.gg/oot/graceful-likelike-6166",
+      "opened_at": "2026-11-29T21:09:29.759Z",
+      "ended_at": "2026-11-29T22:39:58.195Z",
+      "info": "https://ootbingo.github.io/bingo/bingo.html?version=10.6&seed=816947&mode=normal",
+      "bingo_version": "10.6",
+      "bingo_mode": "normal",
+      "entrant_count": 2,
+      "finished_count": 1,
+      "entrants": [
+        {
+          "user_id": "Qbq4dBpJnrovlrG0",
+          "username": "skepticole",
+          "full_name": "skepticole#2789",
+          "status": "done",
+          "finish_time": "P0DT01H22M38.541099S",
+          "finish_seconds": 4958.541099,
+          "place": 1
+        },
+        {
+          "user_id": "DMLq1oZ98e3OeQG8",
+          "username": "Eggmeister",
+          "full_name": "Eggmeister#8699",
+          "status": "dnf",
+          "finish_time": null,
+          "finish_seconds": null,
+          "place": null
+        }
+      ]
+    },
+    {
+      "name": "oot/zany-rauru-4793",
+      "url": "https://racetime.gg/oot/zany-rauru-4793",
+      "opened_at": "2026-11-29T02:21:50.900Z",
+      "ended_at": "2026-11-29T04:42:14.821Z",
+      "info": "https://ootbingo.github.io/bingo/bingo.html?version=10.6&seed=833548&mode=normal",
+      "bingo_version": "10.6",
+      "bingo_mode": "normal",
+      "entrant_count": 3,
+      "finished_count": 3,
+      "entrants": [
+        {
+          "user_id": "Qbq4dBpJnrovlrG0",
+          "username": "skepticole",
+          "full_name": "skepticole#2789",
+          "status": "done",
+          "finish_time": "P0DT01H21M04.512095S",
+          "finish_seconds": 4864.512095,
+          "place": 1
+        },
+        {
+          "user_id": "LNY0OkW1OP3KalP1",
+          "username": "CoffeePot",
+          "full_name": "CoffeePot#0207",
+          "status": "done",
+          "finish_time": "P0DT01H31M40.121880S",
+          "finish_seconds": 5500.12188,
+          "place": 2
+        },
+        {
+          "user_id": "LxldAMBlVYoaOP57",
+          "username": "dot64",
+          "full_name": "dot64#2235",
+          "status": "done",
+          "finish_time": "P0DT02H03M03.419895S",
+          "finish_seconds": 7383.419895,
+          "place": 3
+        }
+      ]
+    },
     {
       "name": "oot/grumpy-colossus-5404",
       "url": "https://racetime.gg/oot/grumpy-colossus-5404",
