@@ -1,14 +1,45 @@
 {
   "metadata": {
-    "generated_at": "2026-12-02T20:47:18.133158+00:00",
+    "generated_at": "2026-12-04T00:18:03.821115+00:00",
     "category": "oot",
     "goal": "Bingo",
     "start_date": "2020-05-05",
-    "end_date": "2026-12-02",
-    "total_races": 4555,
+    "end_date": "2026-12-03",
+    "total_races": 4556,
     "unique_players": 211
   },
   "races": [
+    {
+      "name": "oot/invincible-rupee-6952",
+      "url": "https://racetime.gg/oot/invincible-rupee-6952",
+      "opened_at": "2026-12-03T02:14:23.095Z",
+      "ended_at": "2026-12-03T04:44:18.726Z",
+      "info": "https://ootbingo.github.io/bingo/bingo.html?version=10.6&seed=690912&mode=normal",
+      "bingo_version": "10.6",
+      "bingo_mode": "normal",
+      "entrant_count": 2,
+      "finished_count": 2,
+      "entrants": [
+        {
+          "user_id": "yMewn83V89W405Jv",
+          "username": "PsyMarth",
+          "full_name": "PsyMarth#8881",
+          "status": "done",
+          "finish_time": "P0DT02H09M58.264155S",
+          "finish_seconds": 7798.264155,
+          "place": 1
+        },
+        {
+          "user_id": "b8GPMWwQvO31nEk0",
+          "username": "Midboss",
+          "full_name": "Midboss#2798",
+          "status": "done",
+          "finish_time": "P0DT02H25M10.648290S",
+          "finish_seconds": 8710.64829,
+          "place": 2
+        }
+      ]
+    },
     {
       "name": "oot/graceful-likelike-6166",
       "url": "https://racetime.gg/oot/graceful-likelike-6166",
