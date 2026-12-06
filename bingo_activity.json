@@ -1,14 +1,94 @@
 {
   "metadata": {
-    "generated_at": "2026-12-05T06:33:48.905748+00:00",
+    "generated_at": "2026-12-06T06:26:54.707351+00:00",
     "category": "oot",
     "goal": "Bingo",
     "start_date": "2020-05-05",
-    "end_date": "2026-12-05",
-    "total_races": 4556,
+    "end_date": "2026-12-06",
+    "total_races": 4558,
     "unique_players": 211
   },
   "races": [
+    {
+      "name": "oot/mysterious-bulletbag-1140",
+      "url": "https://racetime.gg/oot/mysterious-bulletbag-1140",
+      "opened_at": "2026-12-04T23:32:12.557Z",
+      "ended_at": "2026-12-05T01:45:38.873Z",
+      "info": "https://ootbingo.github.io/bingo/bingo.html?version=10.6&seed=412445&mode=normal",
+      "bingo_version": "10.6",
+      "bingo_mode": "normal",
+      "entrant_count": 3,
+      "finished_count": 3,
+      "entrants": [
+        {
+          "user_id": "yMewn83V89W405Jv",
+          "username": "PsyMarth",
+          "full_name": "PsyMarth#8881",
+          "status": "done",
+          "finish_time": "P0DT01H46M43.058316S",
+          "finish_seconds": 6403.058316,
+          "place": 1
+        },
+        {
+          "user_id": "b8GPMWwQvO31nEk0",
+          "username": "Midboss",
+          "full_name": "Midboss#2798",
+          "status": "done",
+          "finish_time": "P0DT01H53M44.699307S",
+          "finish_seconds": 6824.699307,
+          "place": 2
+        },
+        {
+          "user_id": "Ek8wpok9KVB5KQyV",
+          "username": "Countdown",
+          "full_name": "Countdown#1864",
+          "status": "done",
+          "finish_time": "P0DT02H03M35.909829S",
+          "finish_seconds": 7415.909829,
+          "place": 3
+        }
+      ]
+    },
+    {
+      "name": "oot/fortunate-skulltula-9670",
+      "url": "https://racetime.gg/oot/fortunate-skulltula-9670",
+      "opened_at": "2026-12-03T23:44:57.726Z",
+      "ended_at": "2026-12-04T01:54:47.603Z",
+      "info": "https://ootbingo.github.io/bingo/bingo.html?version=10.6&seed=46188&mode=normal",
+      "bingo_version": "10.6",
+      "bingo_mode": "normal",
+      "entrant_count": 3,
+      "finished_count": 3,
+      "entrants": [
+        {
+          "user_id": "b8GPMWwQvO31nEk0",
+          "username": "Midboss",
+          "full_name": "Midboss#2798",
+          "status": "done",
+          "finish_time": "P0DT01H56M19.945249S",
+          "finish_seconds": 6979.945249,
+          "place": 1
+        },
+        {
+          "user_id": "yMewn83V89W405Jv",
+          "username": "PsyMarth",
+          "full_name": "PsyMarth#8881",
+          "status": "done",
+          "finish_time": "P0DT01H59M24.123146S",
+          "finish_seconds": 7164.123146,
+          "place": 2
+        },
+        {
+          "user_id": "Ek8wpok9KVB5KQyV",
+          "username": "Countdown",
+          "full_name": "Countdown#1864",
+          "status": "done",
+          "finish_time": "P0DT01H59M55.708641S",
+          "finish_seconds": 7195.708641,
+          "place": 3
+        }
+      ]
+    },
     {
       "name": "oot/invincible-rupee-6952",
       "url": "https://racetime.gg/oot/invincible-rupee-6952",
