@@ -1,14 +1,85 @@
 {
   "metadata": {
-    "generated_at": "2026-12-06T06:26:54.707351+00:00",
+    "generated_at": "2026-12-07T06:47:16.298983+00:00",
     "category": "oot",
     "goal": "Bingo",
     "start_date": "2020-05-05",
-    "end_date": "2026-12-06",
-    "total_races": 4558,
+    "end_date": "2026-12-07",
+    "total_races": 4560,
     "unique_players": 211
   },
   "races": [
+    {
+      "name": "oot/odd-sapphire-1866",
+      "url": "https://racetime.gg/oot/odd-sapphire-1866",
+      "opened_at": "2026-12-05T21:01:02.495Z",
+      "ended_at": "2026-12-05T22:42:19.587Z",
+      "info": "https://ootbingo.github.io/bingo/bingo.html?version=10.6&seed=717055&mode=normal",
+      "bingo_version": "10.6",
+      "bingo_mode": "normal",
+      "entrant_count": 3,
+      "finished_count": 3,
+      "entrants": [
+        {
+          "user_id": "wNZ1KRBOV8W4qAyj",
+          "username": "tob3000",
+          "full_name": "tob3000#4205",
+          "status": "done",
+          "finish_time": "P0DT01H06M25.727200S",
+          "finish_seconds": 3985.7272,
+          "place": 1
+        },
+        {
+          "user_id": "Qbq4dBpJnrovlrG0",
+          "username": "skepticole",
+          "full_name": "skepticole#2789",
+          "status": "done",
+          "finish_time": "P0DT01H20M25.661175S",
+          "finish_seconds": 4825.661175,
+          "place": 2
+        },
+        {
+          "user_id": "XY0eABdkQ4WLKPnz",
+          "username": "Kurt",
+          "full_name": "Kurt#6267",
+          "status": "done",
+          "finish_time": "P0DT01H30M53.282598S",
+          "finish_seconds": 5453.282598,
+          "place": 3
+        }
+      ]
+    },
+    {
+      "name": "oot/fortunate-farore-9988",
+      "url": "https://racetime.gg/oot/fortunate-farore-9988",
+      "opened_at": "2026-12-05T17:56:50.628Z",
+      "ended_at": "2026-12-05T19:47:03.820Z",
+      "info": "https://ootbingo.github.io/bingo/bingo.html?version=10.6&seed=386395&mode=normal",
+      "bingo_version": "10.6",
+      "bingo_mode": "normal",
+      "entrant_count": 2,
+      "finished_count": 2,
+      "entrants": [
+        {
+          "user_id": "Qbq4dBpJnrovlrG0",
+          "username": "skepticole",
+          "full_name": "skepticole#2789",
+          "status": "done",
+          "finish_time": "P0DT01H10M21.121849S",
+          "finish_seconds": 4221.121849,
+          "place": 1
+        },
+        {
+          "user_id": "XY0eABdkQ4WLKPnz",
+          "username": "Kurt",
+          "full_name": "Kurt#6267",
+          "status": "done",
+          "finish_time": "P0DT01H41M01.068987S",
+          "finish_seconds": 6061.068987,
+          "place": 2
+        }
+      ]
+    },
     {
       "name": "oot/mysterious-bulletbag-1140",
       "url": "https://racetime.gg/oot/mysterious-bulletbag-1140",
