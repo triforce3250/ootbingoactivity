@@ -1,14 +1,45 @@
 {
   "metadata": {
-    "generated_at": "2026-12-12T14:14:15.715378+00:00",
+    "generated_at": "2026-12-13T12:19:33.269289+00:00",
     "category": "oot",
     "goal": "Bingo",
     "start_date": "2020-05-05",
-    "end_date": "2026-12-12",
-    "total_races": 4560,
+    "end_date": "2026-12-13",
+    "total_races": 4561,
     "unique_players": 211
   },
   "races": [
+    {
+      "name": "oot/intrepid-bongobongo-9483",
+      "url": "https://racetime.gg/oot/intrepid-bongobongo-9483",
+      "opened_at": "2026-12-12T20:57:38.636Z",
+      "ended_at": "2026-12-12T22:44:07.630Z",
+      "info": "https://ootbingo.github.io/bingo/bingo.html?version=10.6&seed=570424&mode=normal",
+      "bingo_version": "10.6",
+      "bingo_mode": "normal",
+      "entrant_count": 2,
+      "finished_count": 2,
+      "entrants": [
+        {
+          "user_id": "wNZ1KRBOV8W4qAyj",
+          "username": "tob3000",
+          "full_name": "tob3000#4205",
+          "status": "done",
+          "finish_time": "P0DT01H12M36.241436S",
+          "finish_seconds": 4356.241436,
+          "place": 1
+        },
+        {
+          "user_id": "Qbq4dBpJnrovlrG0",
+          "username": "skepticole",
+          "full_name": "skepticole#2789",
+          "status": "done",
+          "finish_time": "P0DT01H31M29.960547S",
+          "finish_seconds": 5489.960547,
+          "place": 2
+        }
+      ]
+    },
     {
       "name": "oot/odd-sapphire-1866",
       "url": "https://racetime.gg/oot/odd-sapphire-1866",
