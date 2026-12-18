@@ -1,14 +1,45 @@
 {
   "metadata": {
-    "generated_at": "2026-12-17T05:11:19.603041+00:00",
+    "generated_at": "2026-12-18T04:32:47.777442+00:00",
     "category": "oot",
     "goal": "Bingo",
     "start_date": "2020-05-05",
-    "end_date": "2026-12-17",
-    "total_races": 4561,
+    "end_date": "2026-12-18",
+    "total_races": 4562,
     "unique_players": 211
   },
   "races": [
+    {
+      "name": "oot/legendary-rauru-1868",
+      "url": "https://racetime.gg/oot/legendary-rauru-1868",
+      "opened_at": "2026-12-13T07:56:33.624Z",
+      "ended_at": "2026-12-13T10:15:35.921Z",
+      "info": "https://ootbingo.github.io/bingo/bingo.html?version=10.6&seed=454965&mode=normal",
+      "bingo_version": "10.6",
+      "bingo_mode": "normal",
+      "entrant_count": 2,
+      "finished_count": 1,
+      "entrants": [
+        {
+          "user_id": "Qbq4dBpJnrovlrG0",
+          "username": "skepticole",
+          "full_name": "skepticole#2789",
+          "status": "done",
+          "finish_time": "P0DT01H22M53.256396S",
+          "finish_seconds": 4973.256396,
+          "place": 1
+        },
+        {
+          "user_id": "LxldAMBlVYoaOP57",
+          "username": "dot64",
+          "full_name": "dot64#2235",
+          "status": "dnf",
+          "finish_time": null,
+          "finish_seconds": null,
+          "place": null
+        }
+      ]
+    },
     {
       "name": "oot/intrepid-bongobongo-9483",
       "url": "https://racetime.gg/oot/intrepid-bongobongo-9483",
