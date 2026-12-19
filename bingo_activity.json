@@ -1,14 +1,94 @@
 {
   "metadata": {
-    "generated_at": "2026-12-18T04:32:47.777442+00:00",
+    "generated_at": "2026-12-19T04:24:18.804141+00:00",
     "category": "oot",
     "goal": "Bingo",
     "start_date": "2020-05-05",
-    "end_date": "2026-12-18",
-    "total_races": 4562,
+    "end_date": "2026-12-19",
+    "total_races": 4564,
     "unique_players": 211
   },
   "races": [
+    {
+      "name": "oot/splendid-dekutree-9065",
+      "url": "https://racetime.gg/oot/splendid-dekutree-9065",
+      "opened_at": "2026-12-18T05:23:29.032Z",
+      "ended_at": "2026-12-18T07:09:47.905Z",
+      "info": "https://ootbingo.github.io/bingo/bingo.html?version=10.6&seed=950801&mode=normal",
+      "bingo_version": "10.6",
+      "bingo_mode": "normal",
+      "entrant_count": 3,
+      "finished_count": 2,
+      "entrants": [
+        {
+          "user_id": "Aa5veoGybABMVr6Z",
+          "username": "triforce3250",
+          "full_name": "triforce3250#2337",
+          "status": "done",
+          "finish_time": "P0DT01H14M02.602219S",
+          "finish_seconds": 4442.602219,
+          "place": 1
+        },
+        {
+          "user_id": "Qbq4dBpJnrovlrG0",
+          "username": "skepticole",
+          "full_name": "skepticole#2789",
+          "status": "done",
+          "finish_time": "P0DT01H29M11.487201S",
+          "finish_seconds": 5351.487201,
+          "place": 2
+        },
+        {
+          "user_id": "LxldAMBlVYoaOP57",
+          "username": "dot64",
+          "full_name": "dot64#2235",
+          "status": "dnf",
+          "finish_time": null,
+          "finish_seconds": null,
+          "place": null
+        }
+      ]
+    },
+    {
+      "name": "oot/tactical-biggoron-3886",
+      "url": "https://racetime.gg/oot/tactical-biggoron-3886",
+      "opened_at": "2026-12-17T16:18:20.399Z",
+      "ended_at": "2026-12-17T18:07:35.018Z",
+      "info": "https://ootbingo.github.io/bingo/bingo.html?version=10.6&seed=238506&mode=normal",
+      "bingo_version": "10.6",
+      "bingo_mode": "normal",
+      "entrant_count": 3,
+      "finished_count": 3,
+      "entrants": [
+        {
+          "user_id": "52QE8oN2NvolywqX",
+          "username": "Roseatia",
+          "full_name": "Roseatia#6256",
+          "status": "done",
+          "finish_time": "P0DT01H13M08.409389S",
+          "finish_seconds": 4388.409389,
+          "place": 1
+        },
+        {
+          "user_id": "Qbq4dBpJnrovlrG0",
+          "username": "skepticole",
+          "full_name": "skepticole#2789",
+          "status": "done",
+          "finish_time": "P0DT01H25M17.719308S",
+          "finish_seconds": 5117.719308,
+          "place": 2
+        },
+        {
+          "user_id": "Va0eMonNwbol9pyJ",
+          "username": "goodgortho",
+          "full_name": "goodgortho#1048",
+          "status": "done",
+          "finish_time": "P0DT01H26M00.416796S",
+          "finish_seconds": 5160.416796,
+          "place": 3
+        }
+      ]
+    },
     {
       "name": "oot/legendary-rauru-1868",
       "url": "https://racetime.gg/oot/legendary-rauru-1868",
