@@ -1,14 +1,147 @@
 {
   "metadata": {
-    "generated_at": "2026-12-27T04:59:11.801805+00:00",
+    "generated_at": "2026-12-28T05:24:24.077783+00:00",
     "category": "oot",
     "goal": "Bingo",
     "start_date": "2020-05-05",
-    "end_date": "2026-12-27",
-    "total_races": 4567,
+    "end_date": "2026-12-28",
+    "total_races": 4571,
     "unique_players": 211
   },
   "races": [
+    {
+      "name": "oot/eager-ingo-9705",
+      "url": "https://racetime.gg/oot/eager-ingo-9705",
+      "opened_at": "2026-12-27T02:29:41.998Z",
+      "ended_at": "2026-12-27T04:06:15.687Z",
+      "info": "https://ootbingo.github.io/bingo/bingo.html?version=10.6&seed=135688&mode=normal",
+      "bingo_version": "10.6",
+      "bingo_mode": "normal",
+      "entrant_count": 2,
+      "finished_count": 2,
+      "entrants": [
+        {
+          "user_id": "wNZ1KRBOV8W4qAyj",
+          "username": "tob3000",
+          "full_name": "tob3000#4205",
+          "status": "done",
+          "finish_time": "P0DT01H08M48.514998S",
+          "finish_seconds": 4128.514998,
+          "place": 1
+        },
+        {
+          "user_id": "Qbq4dBpJnrovlrG0",
+          "username": "skepticole",
+          "full_name": "skepticole#2789",
+          "status": "done",
+          "finish_time": "P0DT01H20M50.351156S",
+          "finish_seconds": 4850.351156,
+          "place": 2
+        }
+      ]
+    },
+    {
+      "name": "oot/swag-hammer-0765",
+      "url": "https://racetime.gg/oot/swag-hammer-0765",
+      "opened_at": "2026-12-26T21:19:26.473Z",
+      "ended_at": "2026-12-26T23:25:35.852Z",
+      "info": "https://ootbingo.github.io/bingo/bingo.html?version=10.6&seed=341728&mode=normal",
+      "bingo_version": "10.6",
+      "bingo_mode": "normal",
+      "entrant_count": 3,
+      "finished_count": 3,
+      "entrants": [
+        {
+          "user_id": "wNZ1KRBOV8W4qAyj",
+          "username": "tob3000",
+          "full_name": "tob3000#4205",
+          "status": "done",
+          "finish_time": "P0DT01H05M08.460467S",
+          "finish_seconds": 3908.460467,
+          "place": 1
+        },
+        {
+          "user_id": "Qbq4dBpJnrovlrG0",
+          "username": "skepticole",
+          "full_name": "skepticole#2789",
+          "status": "done",
+          "finish_time": "P0DT01H19M08.948117S",
+          "finish_seconds": 4748.948117,
+          "place": 2
+        },
+        {
+          "user_id": "XY0eABdkQ4WLKPnz",
+          "username": "Kurt",
+          "full_name": "Kurt#6267",
+          "status": "done",
+          "finish_time": "P0DT01H43M31.353103S",
+          "finish_seconds": 6211.353103,
+          "place": 3
+        }
+      ]
+    },
+    {
+      "name": "oot/chaotic-ganon-5607",
+      "url": "https://racetime.gg/oot/chaotic-ganon-5607",
+      "opened_at": "2026-12-24T17:20:53.405Z",
+      "ended_at": "2026-12-24T19:10:49.754Z",
+      "info": "https://ootbingo.github.io/bingo/bingo.html?version=10.6&seed=400613&mode=normal",
+      "bingo_version": "10.6",
+      "bingo_mode": "normal",
+      "entrant_count": 2,
+      "finished_count": 2,
+      "entrants": [
+        {
+          "user_id": "Qbq4dBpJnrovlrG0",
+          "username": "skepticole",
+          "full_name": "skepticole#2789",
+          "status": "done",
+          "finish_time": "P0DT01H19M45.544458S",
+          "finish_seconds": 4785.544458,
+          "place": 1
+        },
+        {
+          "user_id": "XY0eABdkQ4WLKPnz",
+          "username": "Kurt",
+          "full_name": "Kurt#6267",
+          "status": "done",
+          "finish_time": "P0DT01H39M16.949211S",
+          "finish_seconds": 5956.949211,
+          "place": 2
+        }
+      ]
+    },
+    {
+      "name": "oot/fortunate-poe-9109",
+      "url": "https://racetime.gg/oot/fortunate-poe-9109",
+      "opened_at": "2026-12-24T00:42:38.684Z",
+      "ended_at": "2026-12-24T02:33:06.316Z",
+      "info": "https://ootbingo.github.io/bingo/bingo.html?version=10.6&seed=58275&mode=normal",
+      "bingo_version": "10.6",
+      "bingo_mode": "normal",
+      "entrant_count": 2,
+      "finished_count": 2,
+      "entrants": [
+        {
+          "user_id": "Qbq4dBpJnrovlrG0",
+          "username": "skepticole",
+          "full_name": "skepticole#2789",
+          "status": "done",
+          "finish_time": "P0DT01H21M19.465658S",
+          "finish_seconds": 4879.465658,
+          "place": 1
+        },
+        {
+          "user_id": "XY0eABdkQ4WLKPnz",
+          "username": "Kurt",
+          "full_name": "Kurt#6267",
+          "status": "done",
+          "finish_time": "P0DT01H38M25.077347S",
+          "finish_seconds": 5905.077347,
+          "place": 2
+        }
+      ]
+    },
     {
       "name": "oot/dynamax-koume-3029",
       "url": "https://racetime.gg/oot/dynamax-koume-3029",
